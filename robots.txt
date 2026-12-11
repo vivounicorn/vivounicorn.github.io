@@ -4,6 +4,8 @@ Allow: /archives/
 Allow: /tags/
 Allow: /categories/
 Allow: /about/
+Allow: /research/
+Allow: /research/publications/
 
 Disallow: /vendors/
 Disallow: /js/
