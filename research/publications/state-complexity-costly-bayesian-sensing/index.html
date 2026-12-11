@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>State Complexity of Costly Bayesian Sensing | Lei Zhang</title>
+<meta name="description" content="Research summary for State Complexity of Costly Bayesian Sensing: Horizon, Input Alphabet, and Cost by Lei Zhang.">
+<meta name="author" content="Lei Zhang"><meta name="robots" content="index,follow">
+<meta name="citation_title" content="State Complexity of Costly Bayesian Sensing: Horizon, Input Alphabet, and Cost">
+<meta name="citation_author" content="Zhang, Lei"><meta name="citation_publication_date" content="2026">
+<meta name="citation_language" content="en">
+<link rel="canonical" href="https://vivounicorn.github.io/research/publications/state-complexity-costly-bayesian-sensing/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","name":"State Complexity of Costly Bayesian Sensing: Horizon, Input Alphabet, and Cost","author":{"@type":"Person","name":"Lei Zhang","url":"https://vivounicorn.github.io/research/"},"datePublished":"2026","inLanguage":"en","genre":"Working manuscript","url":"https://vivounicorn.github.io/research/publications/state-complexity-costly-bayesian-sensing/"}</script>
+<style>
+:root{--bg:#f4f4ef;--paper:#fbfbf8;--ink:#171b18;--muted:#646b64;--line:#d9ddd5;--accent:#38664e;--soft:#dce8dc}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}.wrap{width:min(850px,calc(100% - 40px));margin:auto}.nav{padding:23px 0;border-bottom:1px solid var(--line);font-size:12px}.nav a{color:var(--accent);text-decoration:none}.article{padding:75px 0 90px}.eyebrow{font-size:10px;text-transform:uppercase;letter-spacing:.18em;color:var(--accent);font-weight:800}.status{display:inline-block;background:var(--soft);color:var(--accent);font-size:10px;text-transform:uppercase;letter-spacing:.12em;font-weight:800;padding:5px 9px;margin-top:24px}h1{font:clamp(35px,6vw,58px)/1.12 Georgia,serif;letter-spacing:-.045em;margin:18px 0}.authors{color:var(--muted);font-size:13px}.meta{display:flex;gap:15px;flex-wrap:wrap;color:var(--muted);font-size:11px;margin-top:13px}.rule{height:1px;background:var(--line);margin:35px 0}.section-label{font-size:10px;letter-spacing:.17em;text-transform:uppercase;color:var(--accent);font-weight:800;margin-bottom:13px}.abstract{font:20px/1.65 Georgia,serif;letter-spacing:-.015em}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.card{border:1px solid var(--line);background:var(--paper);padding:18px}.card b{display:block;font-size:13px;margin-bottom:7px}.card p{font-size:12px;color:var(--muted);margin:0}.note{font-size:12px;color:var(--muted);background:var(--paper);border-left:3px solid var(--accent);padding:14px 16px;margin-top:25px}.citation{position:relative;background:var(--paper);border:1px solid var(--line);padding:18px;white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace}.copy{border:1px solid var(--line);background:transparent;padding:8px 12px;font-size:11px;margin-top:10px}.back{display:inline-block;margin-top:35px;color:var(--accent);font-size:12px;text-decoration:none}@media(max-width:600px){.article{padding:48px 0 60px}.grid{grid-template-columns:1fr}.abstract{font-size:18px}}
+</style></head>
+<body><div class="wrap"><nav class="nav"><a href="../../">← Lei Zhang / Research</a></nav>
+<main class="article">
+<div class="eyebrow">Research manuscript / Bayesian decision-making</div>
+<div class="status">Working manuscript · 2026</div>
+<h1>State Complexity of Costly Bayesian Sensing: Horizon, Input Alphabet, and Cost</h1>
+<p class="authors"><strong>Lei Zhang</strong></p>
+<div class="meta"><span>Research area: Decision theory</span><span>Finite-state control</span><span>Costly information acquisition</span></div>
+<div class="rule"></div>
+<div class="section-label">Abstract</div>
+<p class="abstract">This work studies finite-state control under costly Bayesian sensing. It asks how the required persistent memory scales with the decision horizon, observation alphabet, and sensing cost, including settings in which multiple observation entry points share a common controller state. The analysis develops state-complexity bounds, identifies cost-dependent changes in scaling behavior, and studies approximation guarantees for finite-state implementations.</p>
+<div class="rule"></div>
+<div class="section-label">Research questions</div>
+<div class="grid">
+<div class="card"><b>Memory complexity</b><p>How many controller states are needed to preserve effective sequential decisions as the horizon grows?</p></div>
+<div class="card"><b>Cost of information</b><p>How does the price of sensing change the structure and complexity of an optimal policy?</p></div>
+<div class="card"><b>Observation structure</b><p>How do input alphabet size and likelihood geometry affect the state requirements?</p></div>
+<div class="card"><b>Approximation</b><p>What guarantees are possible when a decision process is compiled into a finite-state controller?</p></div>
+</div>
+<div class="rule"></div>
+<div class="section-label">Main themes</div>
+<div class="grid">
+<div class="card"><b>Exact binary-sensing analysis</b><p>For a binary symmetric sensing model, the manuscript derives an exact state-complexity upper-bound expression of K² − 3K + 5.</p></div>
+<div class="card"><b>Cost-dependent regimes</b><p>The analysis characterizes a transition in state-complexity scaling from linear growth to bounded complexity as sensing cost changes.</p></div>
+<div class="card"><b>Finite observation alphabets</b><p>For finite-alphabet likelihood structures, the work connects likelihood geometry with polynomial-order state-complexity behavior.</p></div>
+<div class="card"><b>Control approximation</b><p>The manuscript also develops an approximation-error bound for finite-state implementations.</p></div>
+</div>
+<div class="note"><strong>Publication status.</strong> This page describes a working manuscript. It does not claim peer-reviewed publication, conference acceptance, a DOI, or a public full-text release. Bibliographic identifiers and an author-approved manuscript link will be added when confirmed.</div>
+<div class="rule"></div>
+<div class="section-label">Suggested citation</div>
+<div class="citation" id="bib">@unpublished{zhang2026statecomplexity,
+  title  = {State Complexity of Costly Bayesian Sensing: Horizon, Input Alphabet, and Cost},
+  author = {Zhang, Lei},
+  year   = {2026},
+  note   = {Working manuscript}
+}</div>
+<button class="copy" id="copy">Copy BibTeX</button>
+<a class="back" href="../../">← Back to academic homepage</a>
+</main></div>
+<script>document.getElementById("copy").addEventListener("click",async()=>{const b=document.getElementById("copy");try{await navigator.clipboard.writeText(document.getElementById("bib").innerText);b.textContent="Copied"}catch(e){b.textContent="Select and copy the citation"} });</script>
+</body></html>
